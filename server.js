@@ -199,7 +199,7 @@ let gatos = [
 ];
  
 app.get("/", (request, response) =>{
-    response.send("API de recuperação de users funcionando!");
+    response.send("API de gatos e usuarios funcionando");
 });
 
 app.get("/usuarios", (request, response) => {
